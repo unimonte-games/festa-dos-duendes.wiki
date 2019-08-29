@@ -1,1 +1,0 @@
-Seja bem vindo ao "Wiki" do "Festa dos Duendes" (nome provisório do projeto).

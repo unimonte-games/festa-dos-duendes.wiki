@@ -1,0 +1,1 @@
+FAZER: Escrever aqui um manual rápido de como jogar o jogo.
