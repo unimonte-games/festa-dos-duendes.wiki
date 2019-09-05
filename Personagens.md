@@ -1,0 +1,3 @@
+# Jogáveis
+
+# Não jogáveis
