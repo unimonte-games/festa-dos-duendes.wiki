@@ -1,8 +1,13 @@
 |André          |Aurora         |Nicolas         |Victor          |
-|---------------|---------------|----------------|----------------|
-|Programação    |Estética       |Modelagem 3D    |Modelagem 3D    |
-|Documentação   |Narrativa      |Programação     |Testes          |
-|Sonorização    |Animação       |Testes          |Sonorização     |
-|               |Paper          |Sonorização     |Desenho de Nível|
-|               |Sonorização    |Desenho de Nível|                |
+|:-------------:|:-------------:|:--------------:|:--------------:|
 |Projeto de Jogo|Projeto de Jogo|Projeto de Jogo |Projeto de Jogo |
+|Sonorização    |Sonorização    |Sonorização     |Sonorização     |
+|Programação    |       -       |Programação     |       -        |
+|Documentação   |       -       |       -        |       -        |
+|       -       |Arte do Jogo   |       -        |       -        |
+|       -       |Narrativa      |       -        |       -        |
+|       -       |Animação 2D    |       -        |       -        |
+|       -       |Paper          |       -        |       -        |
+|       -       |       -       |Modelagem 3D    |Modelagem 3D    |
+|       -       |       -       |Testes          |Testes          |
+|       -       |       -       |Desenho de Nível|Desenho de Nível|
