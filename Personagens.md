@@ -21,12 +21,14 @@ Todo prefab contém um GameObject filho, responsável pela estética, no ponto 0
 ### Componentes de Personagem
 Os componentes estéticos como os de malha e seu renderizador estarão no objeto de jogo filho descrito logo acima, já o "processamento" ficará no objeto raiz mesmo.
 Os componentes do prefab são:
-  - Controles Jogador (lê entrada do SO via class Input).
-  - Controlador (lê Controles Jogador, logo será executado depois do 1º).
-  - @
-  - Movimentador.
+  - Controles Jogador (lê entrada do SO via classe Input).
+  - Controlador (lê Controles Jogador).
+  - _Controlador X* (lê Controlador e escreve sobre Movimentador)_ 
+  - Movimentador (escreverá sobre Transformação).
 
-Esse _@_ se refere ao _ControladorX_, onde X seria o _contexto_, isso é, tabuleiro, um minijogo específico, etc; ele lerá controlador e escreverá sobre Movimentador.
+Esses componentes devem ser executados um após o outro.
+
+*Esse _ControladorX_ se refere ao componente inserido pelo gerenciador local da cena; onde setá _X_ seria o _contexto_, isso é, tabuleiro ou um minijogo específico.
 
 Mais detalhes de cada um estará na página de [Componentes](https://github.com/unimonte-games/festa-dos-duendes/wiki/Componentes)
 
