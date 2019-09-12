@@ -1,0 +1,1 @@
+_essa página ainda precisa ser escrita devidamente, mas é onde estarão os dados relacionados ao jogo, como pontuação de cada jogador, etc_
