@@ -25,6 +25,7 @@ Os componentes do prefab são:
   - Controlador (lê Controles Jogador).
   - _Controlador X* (lê Controlador e escreve sobre Movimentador)_ 
   - Movimentador (escreverá sobre Transformação).
+  - Identificador Jogador
 
 Esses componentes devem ser executados um após o outro.
 
