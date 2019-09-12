@@ -26,7 +26,7 @@ Os componentes do prefab são:
   - @
   - Movimentador.
 
-Esse _@_ se refere ao ControladorX, onde X seria o _contexto_, isso é, tabuleiro, um minijogo específico, ele lerá controlador e escreverá sobre Movimentador.
+Esse _@_ se refere ao _ControladorX_, onde X seria o _contexto_, isso é, tabuleiro, um minijogo específico, etc; ele lerá controlador e escreverá sobre Movimentador.
 
 Mais detalhes de cada um estará na página de [Componentes](https://github.com/unimonte-games/festa-dos-duendes/wiki/Componentes)
 
