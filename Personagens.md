@@ -23,10 +23,10 @@ Os componentes estéticos como os de malha e seu renderizador estarão no objeto
 Os componentes do prefab são:
   - Controles Jogador (lê entrada do SO via class Input).
   - Controlador (lê Controles Jogador, logo será executado depois do 1º).
-  - *
+  - @
   - Movimentador.
 
-Esse _*_ se refere ao ControladorX, onde X seria o _contexto_, isso é, tabuleiro, um minijogo específico, ele lerá controlador e escreverá sobre Movimentador.
+Esse _@_ se refere ao ControladorX, onde X seria o _contexto_, isso é, tabuleiro, um minijogo específico, ele lerá controlador e escreverá sobre Movimentador.
 
 Mais detalhes de cada um estará na página de [Componentes](https://github.com/unimonte-games/festa-dos-duendes/wiki/Componentes)
 
