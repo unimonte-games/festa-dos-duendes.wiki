@@ -8,3 +8,11 @@
 4. **Movimentador:** Lê seus próprios dados (que foram previamente escritos pelo Controlador _X_), e escreve sobre o componente de Transformação. É o componente mais complexo entre todos, pois pode ter diversas funções externas para o Controlador _X_ usar, como IrPara, Passo, etc.
 
 5. **Identificador Jogador:** Dados de identificação do jogador, como seu JogadorID, podendo ser J1, J2, J3 ou J4.
+
+# Tabuleiro
+
+1. **Gerador Tabuleiro**: Componente que instancia as casas e faz um link entre elas utilizando uma lista duplamente encadeada circular com bifurcações. É possível "Resetar o Tabuleiro" através do menu de contexto e "Gerar o Tabuleiro" pelo botão do componente (esta função automaticamente reseta o tabuleiro).
+
+2. **Casa Base**: Contém uma lista de casas anteriores e uma de casas posteriores, assim como métodos para adicionar casas às listas. Também há a variável Tipo Casa para identificar a cor (Ex: 1-Vermelho, 2-Roxo, 3-Amarelo...).
+
+3. **Conector**: Deriva da Casa Base, ou seja, contém as mesmas variáveis e funções. Contém uma lista de Próximos Conectores para a criação das casas e a Quantidade Casas por rota.
