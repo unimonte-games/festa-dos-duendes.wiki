@@ -13,6 +13,6 @@
 
 1. **Gerador Tabuleiro**: Componente que instancia as casas e faz um link entre elas utilizando uma lista duplamente encadeada circular com bifurcações. É possível "Resetar o Tabuleiro" através do menu de contexto e "Gerar o Tabuleiro" pelo botão do componente (esta função automaticamente reseta o tabuleiro).
 
-2. **Casa Base**: Contém uma lista de casas anteriores e uma de casas posteriores, assim como métodos para adicionar casas às listas. Também há a variável Tipo Casa para identificar a cor (Ex: 1-Vermelho, 2-Roxo, 3-Amarelo...).
+2. **Casa Base**: Contém uma lista de casas anteriores e uma de casas seguintes, assim como métodos para adicionar casas às listas. Também há a variável Tipo Casa para identificar a cor (Ex: 1-Vermelho, 2-Roxo, 3-Amarelo...).
 
-3. **Conector**: Deriva da Casa Base, ou seja, contém as mesmas variáveis e funções. Contém uma lista de Próximos Conectores para a criação das casas e a Quantidade Casas por rota.
+3. **Conector**: Deriva da Casa Base, ou seja, contém as mesmas variáveis e funções. O Tipo Casa do conector é sempre 0. Utiliza a classe Rota para definir os caminhos no tabuleiro, indicando o próximo conector e a quantidade de casas até ele.
