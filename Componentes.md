@@ -1,16 +1,16 @@
 # Jogador
 
-0. **Identificador Jogador:** Dados de identificação do jogador, como seu JogadorID, podendo ser J1, J2, J3 ou J4. Não há processamento aqui.
+1. **Identificador Jogador:** Dados de identificação do jogador, como seu JogadorID, podendo ser J1, J2, J3 ou J4. Não há processamento aqui.
 
-1. **Controles Jogador:** Só contém dados públicos, que no caso serão strings e se refere aos [eixos do Unity](https://docs.unity3d.com/Manual/ConventionalGameInput.html), é por ele que se configura quais eixos serão lidos pelas funções da classe Input no Controlador. Cada variante de personagem contém dados diferentes. Não há processamento aqui.
+2. **Controles Jogador:** Só contém dados públicos, que no caso serão strings e se refere aos [eixos do Unity](https://docs.unity3d.com/Manual/ConventionalGameInput.html), é por ele que se configura quais eixos serão lidos pelas funções da classe Input no Controlador. Cada variante de personagem contém dados diferentes. Não há processamento aqui.
 
 _(a partir daqui a ordem reflete a ordem de execução)_
 
-2. **Controlador:** Lê os dados do Controles Jogador e pelas funções da classe Input obtém as informações de entrada do SO, os resultados são acessíveis externamente.
+3. **Controlador:** Lê os dados do Controles Jogador e pelas funções da classe Input obtém as informações de entrada do SO, os resultados são acessíveis externamente.
 
-3. **Controlador _X_:** _X_ pode se tratar de _tabuleiro_ ou _minijogo_, trata-se de um componente que lê pelo Controlador os comandos do jogador e escreve o resultado pelo Movimentador, mas isso pode variar.
+4. **Controlador _X_:** _X_ pode se tratar de _tabuleiro_ ou _minijogo_, trata-se de um componente que lê pelo Controlador os comandos do jogador e escreve o resultado pelo Movimentador, mas isso pode variar.
 
-4. **Movimentador:** Lê seus próprios dados (que foram previamente escritos pelo Controlador _X_), e escreve sobre o componente de Transformação.
+5. **Movimentador:** Lê seus próprios dados (que foram previamente escritos pelo Controlador _X_), e escreve sobre o componente de Transformação.
 
 # Gerenciadores
 
