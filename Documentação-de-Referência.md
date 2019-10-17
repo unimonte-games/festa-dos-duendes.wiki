@@ -1,4 +1,4 @@
-Página com tabela documentando todas as sub-rotinas do jogo!
+\Página com tabela documentando todas as variáveis, tipos e  sub-rotinas dos componentes do jogo!
 
 # Gerenciadores
 ## Gerenciador Geral
@@ -7,7 +7,7 @@ Página com tabela documentando todas as sub-rotinas do jogo!
 ### Variáveis
 |Modificadores|Tipo|Nome|Descrição|
 |:---:|:---:|:---:|:---:|
-|public static|int|qtdJogadores|Quantidade de jogadores em jogo, apesar de possível, **não o modifique**|
+|public static|int|qtdJogadores|Quantidade de jogadores em jogo, apesar de possível, **não o modifique externamente**.|
 |public const|int|PONTOS_POR_VENCEDOR_MJ|Pontos para serem dados ao jogador que ganhar um minijogo.|
 ### Sub-rotinas
 |Modificadores|Retorna com|Nome|Parâmetros|Descrição|
@@ -16,7 +16,7 @@ Página com tabela documentando todas as sub-rotinas do jogo!
 |public static|bool|PodeDecadastrar|void|Retorna com uma booliana que diz se há um jogador que pode ser descadastrado.|
 |public static|void|CadastrarJogador|void|Se possível, cadastra um jogador.|
 |public static|void|DecadastrarJogador|void|Se possível, descadastra um jogador.|
-|public static|void|PontuarCampeaoMJ|JogadorID|Pontua o jogador correspondente ao parâmetro com _PONTOS_POR_VENCEDOR_MJ_ pontos.|
+|public static|void|PontuarCampeaoMJ|JogadorID|Pontua o jogador correspondente ao parâmetro com ``PONTOS_POR_VENCEDOR_MJ`` pontos.|
 |public static|void|TransitarParaMJ|CenaID|Transitará para a cena correspondente ao parâmetro|
 
 ## Gerenciador MJ Lib
@@ -26,7 +26,7 @@ Página com tabela documentando todas as sub-rotinas do jogo!
 |Modificadores|Tipo|Nome|Descrição|
 |:---:|:---:|:---:|:---:|
 |public|GameObject[]|duendesPrefab|Corresponde aos prefabs dos 4 personagens jogáveis que serão instanciados em jogo; deve ser preenchido na edição da cena do minijogo.|
-|public|float|duracaoPartida|quando a diferença entre o tempo de jogo e o tempo do início da partida do minijogo ultrapassar esse número, a partida do minijogo se finalizará definindo partidaEncerrada como verdadeiro e a chamada de evtAoTerminar.|
+|public|float|duracaoPartida|quando a diferença entre o tempo de jogo e o tempo do início da partida do minijogo ultrapassar esse número, a partida do minijogo se finalizará definindo partidaEncerrada como verdadeiro e a chamada de ``evtAoTerminar``.|
 |public|Transform[]|tr_jogadores|Componentes de transformação dos jogadores instanciados, é gerenciado automaticamente e **não deve ser modificado externamente**.|
 |public|float|tempoPartida|É a diferença entre o tempo de jogo e o tempo do início da partida do minijogo; **não deve ser modificada externamente**.|
 public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não deve ser modificada externamente**.|
@@ -43,7 +43,7 @@ public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não
 |public|struct|EntradaJogador|Contém os valores que representam os comandos do jogador, no caso, eixos horizontal e vertical para movimentação e botão de ação.|
 |public|float|EntradaJogador.eixoH|Valor do eixo horizontal.|
 |public|float|EntradaJogador.eixoV|Valor do eixo vertical.|
-|public|bool|EntradaJogador.acao1|Valor booliano indicando se o botão de ação foi pressionado (GetButtonDown).|
+|public|bool|EntradaJogador.acao1|Valor booliano indicando se o botão de ação foi pressionado (através do ``GetButtonDown``).|
 
 ### Sub-rotinas
 |Modificadores|Retorna com|Nome|Descrição|
