@@ -9,14 +9,27 @@ Página com tabela documentando todas as sub-rotinas do jogo!
 |:---:|:---:|:---:|:---:|
 |public static|int|qtdJogadores|Quantidade de jogadores em jogo, apesar de possível, **não o modifique**|
 |public const|int|PONTOS_POR_VENCEDOR_MJ|Pontos para serem dados ao jogador que ganhar um minijogo.|
-|private static|GerenciadorGeral|instancia|instância de um GerenciadorGeral, sempre só tem um em jogo, é útil pra acessar um método não estático|
 ### Sub-rotinas
 |Modificadores|Retorna com|Nome|Parâmetros|Descrição|
 |:---:|:---:|:---:|:---:|:---:|
-|private|void|Start|void|_Callback_ do Unity, executa-se na inicialização do componente, inicializa a variável instancia e define a si mesmo como não destrutível na troca de cenas.|
 |public static|bool|PodeCadastrar|void|Retorna com uma booliana que diz se há espaço para mais um jogador.|
 |public static|bool|PodeDecadastrar|void|Retorna com uma booliana que diz se há um jogador que pode ser descadastrado.|
 |public static|void|CadastrarJogador|void|Se possível, cadastra um jogador.|
 |public static|void|DecadastrarJogador|void|Se possível, descadastra um jogador.|
 |public static|void|PontuarCampeaoMJ|JogadorID|Pontua o jogador correspondente ao parâmetro com _PONTOS_POR_VENCEDOR_MJ_ pontos.|
 |public static|void|TransitarParaMJ|CenaID|Transitará para a cena correspondente ao parâmetro|
+
+## Gerenciador MJ Lib
+* Arquivo: gerenciadores/GerenciadorMJLib.cs
+* Tipo: Classe MonoBehaviour
+### Variáveis
+|Modificadores|Tipo|Nome|Descrição|
+|:---:|:---:|:---:|:---:|
+|public|GameObject[]|duendesPrefab|Corresponde aos prefabs dos 4 personagens jogáveis que serão instanciados em jogo; deve ser preenchido na edição da cena do minijogo.|
+|public|float|duracaoPartida|quando a diferença entre o tempo de jogo e o tempo do início da partida do minijogo ultrapassar esse número, a partida do minijogo se finalizará definindo partidaEncerrada como verdadeiro e a chamada de evtAoTerminar.|
+|public|Transform[]|tr_jogadores|Componentes de transformação dos jogadores instanciados, é gerenciado automaticamente e **não deve ser modificado externamente**.|
+|public|float|tempoPartida|É a diferença entre o tempo de jogo e o tempo do início da partida do minijogo; **não deve ser modificada externamente**.|
+public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não deve ser modificada externamente**.|
+|public|bool|partidaEncerrada|Indica se a partida do minijogo foi iniciada; **não deve ser modificada externamente**.|
+|public|UnityEvent|evtAoIniciar|Evento que é chamado ao se iniciar a partida.|
+|public|UnityEvent|evtAoTerminar|Evento que é chamado ao se encerrar a partida|
