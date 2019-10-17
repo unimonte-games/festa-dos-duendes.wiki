@@ -14,7 +14,7 @@ _(a partir daqui a ordem reflete a ordem de execução)_
 
 # Gerenciadores
 
-1. **Gerenciador Geral**: Gerencia os aspectos gerais do jogo, como quantidade de jogadores e suas pontuações. Contém funções de de (des)cadastramento de jogadores e gerenciamento de cenas.
+1. **Gerenciador Geral**: Gerencia os aspectos gerais do jogo, como quantidade de jogadores e suas pontuações. Contém funções de de (des)cadastramento de jogadores e gerenciamento de cenas. Por ser um componente importante, há uma página de documentação dedicada ao [Gerenciador Geral](https://github.com/unimonte-games/festa-dos-duendes/wiki/Gerenciador-Geral).
 
 2. **Gerenciador MJ Lib**: Componente com funcionalidades gerais de minijogo, sendo eles referências aos prefabs dos duendes, sua instanciação no início de partida, término da partida após a duração máxima passar, e execução de _callbacks_ por eventos ao início e término da partida.
 
