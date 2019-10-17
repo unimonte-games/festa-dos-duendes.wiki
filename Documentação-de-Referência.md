@@ -3,7 +3,7 @@ Página com tabela documentando todas as sub-rotinas do jogo!
 # Gerenciadores
 ## Gerenciador Geral
 * Arquivo: gerenciadores/GerenciadorGeral.cs
-* Tipo: Classe
+* Tipo: Classe MonoBehaviour
 ### Variáveis
 |Modificadores|Tipo|Nome|Descrição|
 |:---:|:---:|:---:|:---:|
