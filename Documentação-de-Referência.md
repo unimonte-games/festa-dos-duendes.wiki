@@ -1,4 +1,4 @@
-\Página com tabela documentando todas as variáveis, tipos e  sub-rotinas dos componentes do jogo!
+Página com tabela documentando todas as variáveis, tipos e  sub-rotinas dos componentes do jogo.
 
 # Gerenciadores
 ## Gerenciador Geral
@@ -34,8 +34,9 @@ public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não
 |public|UnityEvent|evtAoIniciar|Evento que é chamado ao se iniciar a partida.|
 |public|UnityEvent|evtAoTerminar|Evento que é chamado ao se encerrar a partida|
 
+# Componentes Jogador
 ## Controlador
-* Arquivo: componentes/Jogador/Controlador.cs
+* Arquivo: Componentes/Jogador/Controlador.cs
 * Tipo: Classe MonoBehaviour
 ### Declarações de tipos
 |Modificadores|Tipo|Nome|Descrição|
@@ -49,3 +50,14 @@ public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não
 |Modificadores|Retorna com|Nome|Descrição|
 |:---:|:---:|:---:|:---:|
 |public|EntradaJogador|ObterEntradaJogador|Retorna com a informação dos comandos do jogador.|
+
+
+## Controles Jogador
+* Arquivo: Componentes/Jogador/ControlesJogador.cs
+* Tipo: Classe MonoBehaviour
+### Variáveis
+|Modificadores|Tipo|Nome|Descrição|
+|:---:|:---:|:---:|:---:|
+|public|string|eixoH|Qual o nome do eixo horizontal para ler da lista Axis do sistema de entrada do Unity.|
+|public|string|eixoV|Qual o nome do eixo vertical para ler da lista Axis do sistema de entrada do Unity.|
+|public|string|acao1|Qual o nome do eixo do botão de ação para ler (da lista Axis do sistema de entrada do Unity).|
