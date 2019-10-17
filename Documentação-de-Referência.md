@@ -61,3 +61,12 @@ public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não
 |public|string|eixoH|Qual o nome do eixo horizontal para ler da lista Axis do sistema de entrada do Unity.|
 |public|string|eixoV|Qual o nome do eixo vertical para ler da lista Axis do sistema de entrada do Unity.|
 |public|string|acao1|Qual o nome do eixo do botão de ação para ler (da lista Axis do sistema de entrada do Unity).|
+
+
+## Identificador Jogador
+* Arquivo: Componentes/Jogador/IdentificadorJogador.cs
+* Tipo: Classe MonoBehaviour
+### Variáveis
+|Modificadores|Tipo|Nome|Descrição|
+|:---:|:---:|:---:|:---:|
+|public|JogadorID|jogadorId|A qual jogador esse personagem pertence.|
