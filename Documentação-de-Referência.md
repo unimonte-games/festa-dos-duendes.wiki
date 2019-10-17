@@ -70,3 +70,13 @@ public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não
 |Modificadores|Tipo|Nome|Descrição|
 |:---:|:---:|:---:|:---:|
 |public|JogadorID|jogadorId|A qual jogador esse personagem pertence.|
+
+## Movimentador
+* Arquivo: Componentes/Jogador/Movimentador.cs
+* Tipo: Classe MonoBehaviour
+### Variáveis
+|Modificadores|Tipo|Nome|Descrição|
+|:---:|:---:|:---:|:---:|
+|public|float|velocidade|Velocidade de movimento; se é por sefundo ou por quadro de jogo depende do ``usarDeltaTime``.|
+|public|Vector3|direcao|Direção do movimento; deve se tomar o cuidado para deixar a magnitude = 1.|
+|public|bool|usarDeltaTime|Define se a velocidade de movimento é por quadro ou por segundo, por padrão é verdadeiro (por segundo)|
