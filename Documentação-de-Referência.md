@@ -33,3 +33,19 @@ public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não
 |public|bool|partidaEncerrada|Indica se a partida do minijogo foi iniciada; **não deve ser modificada externamente**.|
 |public|UnityEvent|evtAoIniciar|Evento que é chamado ao se iniciar a partida.|
 |public|UnityEvent|evtAoTerminar|Evento que é chamado ao se encerrar a partida|
+
+## Controlador
+* Arquivo: componentes/Jogador/Controlador.cs
+* Tipo: Classe MonoBehaviour
+### Declarações de tipos
+|Modificadores|Tipo|Nome|Descrição|
+|:---:|:---:|:---:|:---:|
+|public|struct|EntradaJogador|Contém os valores que representam os comandos do jogador, no caso, eixos horizontal e vertical para movimentação e botão de ação.|
+|public|float|EntradaJogador.eixoH|Valor do eixo horizontal.|
+|public|float|EntradaJogador.eixoV|Valor do eixo vertical.|
+|public|bool|EntradaJogador.acao1|Valor booliano indicando se o botão de ação foi pressionado (GetButtonDown).|
+
+### Sub-rotinas
+|Modificadores|Retorna com|Nome|Descrição|
+|:---:|:---:|:---:|:---:|
+|public|EntradaJogador|ObterEntradaJogador|Retorna com a informação dos comandos do jogador.|
