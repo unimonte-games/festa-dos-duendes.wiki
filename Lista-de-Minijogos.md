@@ -1,7 +1,7 @@
 Codinome: Nome para implementação
 Nome em Jogo: Nome do minijogo apresentado para o jogador.
 
-O codinome não é mutável durante o projeto, servindo apenas como apelido estável.
+O codinome é imutável durante o projeto, servindo apenas como apelido estável.
 
 |     Codinome    |   Nome em Jogo  |                              _issue_                               |
 |:---------------:|:---------------:|:------------------------------------------------------------------:|
