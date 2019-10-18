@@ -8,3 +8,5 @@ O codinome não é mutável durante o projeto, servindo apenas como apelido est�
 | balde_das_macas | Balde das Maçãs |
 |   quebra_botao  |  Quebra Botões  |
 | pesca_escorrega | Pesca Escorrega |
+|   flauta_hero   |   Flauta Hero   |
+|_nomenãodecidido_|_nomenãodecidido_|
