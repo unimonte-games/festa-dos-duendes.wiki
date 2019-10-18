@@ -7,8 +7,9 @@ Página com tabela documentando todas as variáveis, tipos e  sub-rotinas dos co
 ### Variáveis
 |Modificadores|Tipo|Nome|Descrição|
 |:---:|:---:|:---:|:---:|
-|public static|int|qtdJogadores|Quantidade de jogadores em jogo, apesar de possível, **não o modifique externamente**.|
+|public static|int|qtdJogadores|Quantidade de jogadores em jogo, apesar de possível; **não o modifique externamente**.|
 |public const|int|PONTOS_POR_VENCEDOR_MJ|Pontos para serem dados ao jogador que ganhar um minijogo.|
+|public static|int[]|pontuacao|inicializado com tamanho 4, armazena pontuação de cada jogador; **não o modifique externamente**.|
 ### Sub-rotinas
 |Modificadores|Retorna com|Nome|Parâmetros|Descrição|
 |:---:|:---:|:---:|:---:|:---:|
