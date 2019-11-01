@@ -1,5 +1,23 @@
 Página com tabela documentando todas as variáveis, tipos e  sub-rotinas dos componentes do jogo.
 
+# Sumário
+* [Gerenciadores](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#gerenciadores)
+    * [Gerenciador Geral](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#gerenciador-geral)
+        * [Variáveis](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#vari%C3%A1veis)
+        * [Sub-Rotinas](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#sub-rotinas)
+    * [Gerenciador MJ Lib](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#gerenciador-mj-lib)
+        * [Variáveis](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#vari%C3%A1veis-1)
+* [Componentes Jogador](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#componentes-jogador)
+    * [Controlador](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#controlador)
+        * [Declarações de Tipos](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#declara%C3%A7%C3%B5es-de-tipos)
+        * [Sub-rotinas](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#sub-rotinas-1)
+    * [Controles Jogador](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#controles-jogador)
+        * [Variáveis](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#vari%C3%A1veis-2)
+    * [Identificador Jogador](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#identificador-jogador)
+        * [Variáveis](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#vari%C3%A1veis-3)
+    * [Movimentador Jogador](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#movimentador)
+        * [Variáveis](https://github.com/unimonte-games/festa-dos-duendes/wiki/Documenta%C3%A7%C3%A3o-de-Refer%C3%AAncia#vari%C3%A1veis-4)
+
 # Gerenciadores
 ## Gerenciador Geral
 * Arquivo: gerenciadores/GerenciadorGeral.cs
