@@ -26,6 +26,8 @@ Página com tabela documentando todas as variáveis, tipos e  sub-rotinas dos co
 ### Variáveis
 |Modificadores|Tipo|Nome|Descrição|
 |:---:|:---:|:---:|:---:|
+|public|Text|txtTela|Texto para fazer contagem regressiva e indicar jogador vencedor|
+|public|JogadorID|jogadorCampeao|JogadorID do jogador vencedor|
 |public|GameObject[]|duendesPrefab|Corresponde aos prefabs dos 4 personagens jogáveis que serão instanciados em jogo; deve ser preenchido na edição da cena do minijogo.|
 |public|float|duracaoPartida|quando a diferença entre o tempo de jogo e o tempo do início da partida do minijogo ultrapassar esse número, a partida do minijogo se finalizará definindo partidaEncerrada como verdadeiro e a chamada de ``evtAoTerminar``.|
 |public|Transform[]|tr_jogadores|Componentes de transformação dos jogadores instanciados, é gerenciado automaticamente e **não deve ser modificado externamente**.|
