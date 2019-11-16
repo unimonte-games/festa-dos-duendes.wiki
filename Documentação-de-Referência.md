@@ -101,3 +101,4 @@ public|bool|partidaIniciada|Indica se a partida do minijogo foi iniciada; **não
 |public|float|velocidade|Velocidade de movimento; se é por sefundo ou por quadro de jogo depende do ``usarDeltaTime``.|
 |public|Vector3|direcao|Direção do movimento; deve se tomar o cuidado para deixar a magnitude = 1.|
 |public|bool|usarDeltaTime|Define se a velocidade de movimento é por quadro ou por segundo, por padrão é verdadeiro (por segundo)|
+|public|bool|relativoAoGlobal|Se a movimentação deve usar os eixos locais ou globais|
