@@ -24,8 +24,6 @@ Essa casa aprisiona o duende em cima dela em uma garrafa, onde ele fica preso se
 Essa casa dá um melhoramento de graça ao duende que pisar nela para utilizar mais tarde na partida.
 
 # Controles
-**Instruções:**
-
 Os controles do tabuleiro são o mouse e os botões da tela.
 
 Os controles dos minijogos são "movimento" e "botão de ação"; o mapa dos controles para cada jogador são:
