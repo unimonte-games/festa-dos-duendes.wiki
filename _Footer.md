@@ -1,0 +1,1 @@
+Festa dos Duendes é um projeto desenvolvido por alunos do curso de Jogos Digitais da Universidade São Judas Tadeu - Campus Unimonte, sem fins lucrativos. 
