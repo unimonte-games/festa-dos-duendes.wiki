@@ -1,15 +1,7 @@
 # Descrição
-## Jogador 1
-## Jogador 2
-## Jogador 3
-## Jogador 4
-
-## Não jogáveis
-### Caracol
-Chefe da floresta
-
-### Coruja
-Guia da floresta
+## Jogadores
+Existem 4 jogadores, que são duendes, eles são feitos de vários recortes sprite, sendo assim animado pela técnica de _cut out_. Também há um contorno em seu sprite.
+A única diferença entre os jogadores são seus controles, como detalhado em [Controles](), e a cor de suas roupas, que são respectivamente, vermelho, azul, verde e amarelo.
 
 # Implementação
 ## Personagens
